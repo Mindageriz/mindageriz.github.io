@@ -9,6 +9,13 @@
     <lastBuildDate>Thu, 03 Dec 2026 01:00:00 +0200</lastBuildDate>
     <atom:link href="https://mindageriz.github.io/index.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Apie mane</title>
+      <link>https://mindageriz.github.io/apie/</link>
+      <pubDate>Thu, 03 Dec 2026 01:00:00 +0200</pubDate>
+      <guid>https://mindageriz.github.io/apie/</guid>
+      <description>&lt;p&gt;Mindaugas Bartulis, PRIfs-23. ProgramÅ³ sistemos, VILNIUS TECH.&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Pirmas įrašas</title>
       <link>https://mindageriz.github.io/posts/pirmas-irasas/</link>
       <pubDate>Thu, 03 Dec 2026 01:00:00 +0200</pubDate>
